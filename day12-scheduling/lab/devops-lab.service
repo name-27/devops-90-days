@@ -1,0 +1,6 @@
+[Unit]
+Description=DevOps scheduling lab task
+
+[Service]
+Type=oneshot
+ExecStart=/home/name/devops-90-days/day12-scheduling/lab/timer-task.sh

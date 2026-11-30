@@ -1,0 +1,9 @@
+[Unit]
+Description=Run DevOps lab task every minute
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+Unit=devops-lab.service
+
+[Install]
+WantedBy=timers.target
