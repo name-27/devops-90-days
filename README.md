@@ -41,6 +41,7 @@
 - [x] Day 10 — Linux logs and diagnostics
 - [x] Day 11 — Linux boot process and systemd
 - [x] Day 12 — Linux scheduling: cron, at and systemd timers
+- [x] Day 13 — Linux administration and troubleshooting
 
 ## Практические проекты
 
@@ -62,3 +63,4 @@
 - `day10-linux-logs/` — системные журналы, диагностика Linux, основы сетевой диагностики и ротация логов с помощью logrotate.
 - `day11-boot-systemd/` — процесс загрузки Linux, UEFI, GRUB, kernel, initramfs, systemd, targets, unit-файлы, зависимости и порядок запуска.
 - `day12-scheduling/` — планирование задач в Linux, cron, at, systemd timers и диагностика выполнения.
+- `day13-linux-troubleshooting/` — диагностика и администрирование Linux, анализ системных ресурсов, процессов, служб, дисков, файловых систем и сетевых подключений.
