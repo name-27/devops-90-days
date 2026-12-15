@@ -17,7 +17,7 @@
 
 | Дни | Направление | Статус |
 |---|---|---|
-| 01–14 | Linux и Bash | В процессе |
+| 01–14 | Linux и Bash | Завершено |
 | 15–25 | Git и GitHub | Не начато |
 | 26–36 | Сети, DNS, HTTP, SSH, Nginx | Не начато |
 | 37–49 | Docker, Docker Compose, Python | Не начато |
@@ -42,6 +42,7 @@
 - [x] Day 11 — Linux boot process and systemd
 - [x] Day 12 — Linux scheduling: cron, at and systemd timers
 - [x] Day 13 — Linux administration and troubleshooting
+- [x] Day 14 — Bash scripting and automation
 
 ## Практические проекты
 
@@ -64,3 +65,4 @@
 - `day11-boot-systemd/` — процесс загрузки Linux, UEFI, GRUB, kernel, initramfs, systemd, targets, unit-файлы, зависимости и порядок запуска.
 - `day12-scheduling/` — планирование задач в Linux, cron, at, systemd timers и диагностика выполнения.
 - `day13-linux-troubleshooting/` — диагностика и администрирование Linux, анализ системных ресурсов, процессов, служб, дисков, файловых систем и сетевых подключений.
+- `day14-bash-scripting/` — расширенные возможности Bash, обработка ошибок, аргументы командной строки, массивы, логирование, перенаправление потоков и автоматизация с помощью shell-скриптов.

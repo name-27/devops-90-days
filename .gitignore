@@ -2,3 +2,9 @@
 day08-lvm-swap/lab/disk1.img
 day08-lvm-swap/lab/disk2.img
 day08-lvm-swap/lab/swapfile
+
+# Day 14 - Generated system reports and runtime log
+day14-bash-scripting/lab/reports/
+day14-bash-scripting/lab/custom-reports/
+day14-bash-scripting/lab/new-reports/
+day14-bash-scripting/lab/logs/system-info.log
