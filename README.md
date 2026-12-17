@@ -18,7 +18,7 @@
 | Дни | Направление | Статус |
 |---|---|---|
 | 01–14 | Linux и Bash | Завершено |
-| 15–25 | Git и GitHub | Не начато |
+| 15–25 | Git и GitHub | В процессе |
 | 26–36 | Сети, DNS, HTTP, SSH, Nginx | Не начато |
 | 37–49 | Docker, Docker Compose, Python | Не начато |
 | 50–61 | CI/CD, GitHub Actions | Не начато |
@@ -43,6 +43,7 @@
 - [x] Day 12 — Linux scheduling: cron, at and systemd timers
 - [x] Day 13 — Linux administration and troubleshooting
 - [x] Day 14 — Bash scripting and automation
+- [x] Day 15 — Git fundamentals and repository workflow
 
 ## Практические проекты
 
@@ -66,3 +67,4 @@
 - `day12-scheduling/` — планирование задач в Linux, cron, at, systemd timers и диагностика выполнения.
 - `day13-linux-troubleshooting/` — диагностика и администрирование Linux, анализ системных ресурсов, процессов, служб, дисков, файловых систем и сетевых подключений.
 - `day14-bash-scripting/` — расширенные возможности Bash, обработка ошибок, аргументы командной строки, массивы, логирование, перенаправление потоков и автоматизация с помощью shell-скриптов.
+- `day15-git/` — основы Git, внутреннее устройство репозитория, объекты Git, история изменений, ветвление, слияние, разрешение конфликтов и восстановление состояния репозитория.

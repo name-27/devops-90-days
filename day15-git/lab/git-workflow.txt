@@ -1,0 +1,4 @@
+Git Workflow Lab
+Day 15
+Learning Git internals
+Understanding the Staging Area
